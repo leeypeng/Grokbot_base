@@ -1,4 +1,4 @@
-﻿# codex-skills
+﻿# codex_base
 
 本文件夹是 BOSS Lee 本机 Codex 已安装 skill 的备份，与仓库原有 `skills/`（Grok Bot / Jarvis 技能）分开存放，不要混。
 
